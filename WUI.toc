@@ -1,0 +1,12 @@
+## IconTexture: Interface/AddOns/WUI/Media/images/wang.tga
+## Title: |cff00ffffWUI|r
+## Notes: 编辑模式冷却管理器导入工具。
+## Version: v20260213
+## SavedVariables: WUIDB
+## Interface: 120001, 120000, 380000
+## Dependencies: LibSharedMedia-3.0
+## OptionalDeps: LibEQOLEditMode-1.0, SenseiClassResourceBar, ElvUI
+
+Libs\libs.xml
+WUI.lua
+Game\!load.xml
